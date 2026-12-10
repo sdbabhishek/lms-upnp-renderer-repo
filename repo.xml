@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<extensions>
+	<details>
+		<title lang="EN">UPnP Renderer plugin repository</title>
+	</details>
+	<plugins>
+		<plugin name="UPnPRenderer" version="1.0.0" minTarget="8.0" maxTarget="*">
+			<title lang="EN">UPnP Renderer</title>
+			<desc lang="EN">Show every Lyrion player as a UPnP/DLNA renderer, so UPnP controllers (Samsung Music, Hi-Fi Cast, BubbleUPnP, ...) can play to it with a working seek bar, play/pause and no queue limit. Created with the help of AI (Claude by Anthropic) and tested by a human. Open source (MIT).</desc>
+			<changes lang="EN">First release. Tested with Samsung Music, Hi-Fi Cast and BubbleUPnP. Known limitation: Windows "Cast to device" does not work.</changes>
+			<creator>Abhishek</creator>
+			<email></email>
+			<link>https://github.com/sdbabhishek/lms-upnp-renderer-repo</link>
+			<url>https://github.com/sdbabhishek/lms-upnp-renderer-repo/releases/download/v1.0.0/UPnPRenderer-1.0.0.zip</url>
+			<sha>6c8d5681bceb99d656435f6c4e155bc8fdfb56b3</sha>
+		</plugin>
+	</plugins>
+</extensions>
